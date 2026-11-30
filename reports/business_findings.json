@@ -1,0 +1,149 @@
+{
+  "status": "Complete",
+  "total_orders": 99441,
+  "total_revenue": 15843553.24,
+  "average_order_value": 159.33,
+  "unique_customers": 96096,
+  "average_review_score": 4.09,
+  "late_delivery_percentage": 6.77,
+  "monthly_revenue": [
+    {
+      "month": "2016-09",
+      "revenue": 354.75
+    },
+    {
+      "month": "2016-10",
+      "revenue": 56808.84
+    },
+    {
+      "month": "2016-12",
+      "revenue": 19.62
+    },
+    {
+      "month": "2017-01",
+      "revenue": 137188.49
+    },
+    {
+      "month": "2017-02",
+      "revenue": 286280.62
+    },
+    {
+      "month": "2017-03",
+      "revenue": 432048.59
+    },
+    {
+      "month": "2017-04",
+      "revenue": 412422.24
+    },
+    {
+      "month": "2017-05",
+      "revenue": 586190.95
+    },
+    {
+      "month": "2017-06",
+      "revenue": 502963.04
+    },
+    {
+      "month": "2017-07",
+      "revenue": 584971.62
+    },
+    {
+      "month": "2017-08",
+      "revenue": 668204.6
+    },
+    {
+      "month": "2017-09",
+      "revenue": 720398.91
+    },
+    {
+      "month": "2017-10",
+      "revenue": 769312.37
+    },
+    {
+      "month": "2017-11",
+      "revenue": 1179143.77
+    },
+    {
+      "month": "2017-12",
+      "revenue": 863547.23
+    },
+    {
+      "month": "2018-01",
+      "revenue": 1107301.89
+    },
+    {
+      "month": "2018-02",
+      "revenue": 986908.96
+    },
+    {
+      "month": "2018-03",
+      "revenue": 1155126.82
+    },
+    {
+      "month": "2018-04",
+      "revenue": 1159698.04
+    },
+    {
+      "month": "2018-05",
+      "revenue": 1149781.82
+    },
+    {
+      "month": "2018-06",
+      "revenue": 1022677.11
+    },
+    {
+      "month": "2018-07",
+      "revenue": 1058728.03
+    },
+    {
+      "month": "2018-08",
+      "revenue": 1003308.47
+    },
+    {
+      "month": "2018-09",
+      "revenue": 166.46
+    }
+  ],
+  "top_categories": [
+    {
+      "category": "health_beauty",
+      "revenue": 1441248.07
+    },
+    {
+      "category": "watches_gifts",
+      "revenue": 1305541.61
+    },
+    {
+      "category": "bed_bath_table",
+      "revenue": 1241681.72
+    },
+    {
+      "category": "sports_leisure",
+      "revenue": 1156656.48
+    },
+    {
+      "category": "computers_accessories",
+      "revenue": 1059272.4
+    },
+    {
+      "category": "furniture_decor",
+      "revenue": 902511.79
+    },
+    {
+      "category": "housewares",
+      "revenue": 778397.77
+    },
+    {
+      "category": "cool_stuff",
+      "revenue": 719329.95
+    },
+    {
+      "category": "auto",
+      "revenue": 685384.32
+    },
+    {
+      "category": "garden_tools",
+      "revenue": 584219.21
+    }
+  ]
+}

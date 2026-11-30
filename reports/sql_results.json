@@ -1,0 +1,934 @@
+{
+  "01_data_validation.sql": [
+    {
+      "columns": [
+        "table_name",
+        "row_count"
+      ],
+      "rows": [
+        {
+          "table_name": "customers",
+          "row_count": 99441
+        },
+        {
+          "table_name": "orders",
+          "row_count": 99441
+        },
+        {
+          "table_name": "order_items",
+          "row_count": 112650
+        },
+        {
+          "table_name": "order_payments",
+          "row_count": 103886
+        },
+        {
+          "table_name": "order_reviews",
+          "row_count": 98410
+        },
+        {
+          "table_name": "products",
+          "row_count": 32951
+        },
+        {
+          "table_name": "sellers",
+          "row_count": 3095
+        }
+      ]
+    },
+    {
+      "columns": [
+        "order_rows",
+        "distinct_orders"
+      ],
+      "rows": [
+        {
+          "order_rows": 99441,
+          "distinct_orders": 99441
+        }
+      ]
+    },
+    {
+      "columns": [
+        "order_id"
+      ],
+      "rows": []
+    },
+    {
+      "columns": [
+        "order_id",
+        "order_item_id"
+      ],
+      "rows": []
+    }
+  ],
+  "02_sales_analysis.sql": [
+    {
+      "columns": [
+        "total_orders",
+        "total_revenue",
+        "average_order_value"
+      ],
+      "rows": [
+        {
+          "total_orders": 99441,
+          "total_revenue": 15843553.24,
+          "average_order_value": 159.33
+        }
+      ]
+    },
+    {
+      "columns": [
+        "sales_month",
+        "revenue",
+        "month_over_month_change",
+        "month_over_month_pct"
+      ],
+      "rows": [
+        {
+          "sales_month": "2016-09",
+          "revenue": 354.75,
+          "month_over_month_change": null,
+          "month_over_month_pct": null
+        },
+        {
+          "sales_month": "2016-10",
+          "revenue": 56808.84,
+          "month_over_month_change": 56454.09,
+          "month_over_month_pct": 15913.77
+        },
+        {
+          "sales_month": "2016-12",
+          "revenue": 19.62,
+          "month_over_month_change": -56789.22,
+          "month_over_month_pct": -99.97
+        },
+        {
+          "sales_month": "2017-01",
+          "revenue": 137188.49,
+          "month_over_month_change": 137168.87,
+          "month_over_month_pct": 699127.78
+        },
+        {
+          "sales_month": "2017-02",
+          "revenue": 286280.62,
+          "month_over_month_change": 149092.13,
+          "month_over_month_pct": 108.68
+        },
+        {
+          "sales_month": "2017-03",
+          "revenue": 432048.59,
+          "month_over_month_change": 145767.97,
+          "month_over_month_pct": 50.92
+        },
+        {
+          "sales_month": "2017-04",
+          "revenue": 412422.24,
+          "month_over_month_change": -19626.35,
+          "month_over_month_pct": -4.54
+        },
+        {
+          "sales_month": "2017-05",
+          "revenue": 586190.95,
+          "month_over_month_change": 173768.71,
+          "month_over_month_pct": 42.13
+        },
+        {
+          "sales_month": "2017-06",
+          "revenue": 502963.04,
+          "month_over_month_change": -83227.91,
+          "month_over_month_pct": -14.2
+        },
+        {
+          "sales_month": "2017-07",
+          "revenue": 584971.62,
+          "month_over_month_change": 82008.58,
+          "month_over_month_pct": 16.31
+        },
+        {
+          "sales_month": "2017-08",
+          "revenue": 668204.6,
+          "month_over_month_change": 83232.98,
+          "month_over_month_pct": 14.23
+        },
+        {
+          "sales_month": "2017-09",
+          "revenue": 720398.91,
+          "month_over_month_change": 52194.31,
+          "month_over_month_pct": 7.81
+        },
+        {
+          "sales_month": "2017-10",
+          "revenue": 769312.37,
+          "month_over_month_change": 48913.46,
+          "month_over_month_pct": 6.79
+        },
+        {
+          "sales_month": "2017-11",
+          "revenue": 1179143.77,
+          "month_over_month_change": 409831.4,
+          "month_over_month_pct": 53.27
+        },
+        {
+          "sales_month": "2017-12",
+          "revenue": 863547.23,
+          "month_over_month_change": -315596.54,
+          "month_over_month_pct": -26.76
+        },
+        {
+          "sales_month": "2018-01",
+          "revenue": 1107301.89,
+          "month_over_month_change": 243754.66,
+          "month_over_month_pct": 28.23
+        },
+        {
+          "sales_month": "2018-02",
+          "revenue": 986908.96,
+          "month_over_month_change": -120392.93,
+          "month_over_month_pct": -10.87
+        },
+        {
+          "sales_month": "2018-03",
+          "revenue": 1155126.82,
+          "month_over_month_change": 168217.86,
+          "month_over_month_pct": 17.04
+        },
+        {
+          "sales_month": "2018-04",
+          "revenue": 1159698.04,
+          "month_over_month_change": 4571.22,
+          "month_over_month_pct": 0.4
+        },
+        {
+          "sales_month": "2018-05",
+          "revenue": 1149781.82,
+          "month_over_month_change": -9916.22,
+          "month_over_month_pct": -0.86
+        },
+        {
+          "sales_month": "2018-06",
+          "revenue": 1022677.11,
+          "month_over_month_change": -127104.71,
+          "month_over_month_pct": -11.05
+        },
+        {
+          "sales_month": "2018-07",
+          "revenue": 1058728.03,
+          "month_over_month_change": 36050.92,
+          "month_over_month_pct": 3.53
+        },
+        {
+          "sales_month": "2018-08",
+          "revenue": 1003308.47,
+          "month_over_month_change": -55419.56,
+          "month_over_month_pct": -5.23
+        },
+        {
+          "sales_month": "2018-09",
+          "revenue": 166.46,
+          "month_over_month_change": -1003142.01,
+          "month_over_month_pct": -99.98
+        }
+      ]
+    }
+  ],
+  "03_customer_analysis.sql": [
+    {
+      "columns": [
+        "unique_customers",
+        "unique_customer_accounts"
+      ],
+      "rows": [
+        {
+          "unique_customers": 96096,
+          "unique_customer_accounts": 99441
+        }
+      ]
+    },
+    {
+      "columns": [
+        "customer_unique_id",
+        "order_count",
+        "lifetime_value",
+        "value_rank"
+      ],
+      "rows": [
+        {
+          "customer_unique_id": "0a0a92112bd4c708ca5fde585afaa872",
+          "order_count": 1,
+          "lifetime_value": 13664.08,
+          "value_rank": 1
+        },
+        {
+          "customer_unique_id": "da122df9eeddfedc1dc1f5349a1a690c",
+          "order_count": 2,
+          "lifetime_value": 7571.63,
+          "value_rank": 2
+        },
+        {
+          "customer_unique_id": "763c8b1c9c68a0229c42c9fc6f662b93",
+          "order_count": 1,
+          "lifetime_value": 7274.88,
+          "value_rank": 3
+        },
+        {
+          "customer_unique_id": "dc4802a71eae9be1dd28f5d788ceb526",
+          "order_count": 1,
+          "lifetime_value": 6929.31,
+          "value_rank": 4
+        },
+        {
+          "customer_unique_id": "459bef486812aa25204be022145caa62",
+          "order_count": 1,
+          "lifetime_value": 6922.21,
+          "value_rank": 5
+        },
+        {
+          "customer_unique_id": "ff4159b92c40ebe40454e3e6a7c35ed6",
+          "order_count": 1,
+          "lifetime_value": 6726.66,
+          "value_rank": 6
+        },
+        {
+          "customer_unique_id": "4007669dec559734d6f53e029e360987",
+          "order_count": 1,
+          "lifetime_value": 6081.54,
+          "value_rank": 7
+        },
+        {
+          "customer_unique_id": "5d0a2980b292d049061542014e8960bf",
+          "order_count": 1,
+          "lifetime_value": 4809.44,
+          "value_rank": 8
+        },
+        {
+          "customer_unique_id": "eebb5dda148d3893cdaf5b5ca3040ccb",
+          "order_count": 1,
+          "lifetime_value": 4764.34,
+          "value_rank": 9
+        },
+        {
+          "customer_unique_id": "48e1ac109decbb87765a3eade6854098",
+          "order_count": 1,
+          "lifetime_value": 4681.78,
+          "value_rank": 10
+        },
+        {
+          "customer_unique_id": "c8460e4251689ba205045f3ea17884a1",
+          "order_count": 4,
+          "lifetime_value": 4655.88,
+          "value_rank": 11
+        },
+        {
+          "customer_unique_id": "edde2314c6c30e864a128ac95d6b2112",
+          "order_count": 1,
+          "lifetime_value": 4513.32,
+          "value_rank": 12
+        },
+        {
+          "customer_unique_id": "a229eba70ec1c2abef51f04987deb7a5",
+          "order_count": 1,
+          "lifetime_value": 4445.5,
+          "value_rank": 13
+        },
+        {
+          "customer_unique_id": "edf81e1f3070b9dac83ec83dacdbb9bc",
+          "order_count": 1,
+          "lifetime_value": 4194.76,
+          "value_rank": 14
+        },
+        {
+          "customer_unique_id": "fa562ef24d41361e476e748681810e1e",
+          "order_count": 1,
+          "lifetime_value": 4175.26,
+          "value_rank": 15
+        },
+        {
+          "customer_unique_id": "ca27f3dac28fb1063faddd424c9d95fa",
+          "order_count": 1,
+          "lifetime_value": 4163.51,
+          "value_rank": 16
+        },
+        {
+          "customer_unique_id": "055ec572ac7f3c7bdd04a183830ebe59",
+          "order_count": 2,
+          "lifetime_value": 4053.08,
+          "value_rank": 17
+        },
+        {
+          "customer_unique_id": "5e713be0853d8986528d7869a0811d2b",
+          "order_count": 1,
+          "lifetime_value": 4042.74,
+          "value_rank": 18
+        },
+        {
+          "customer_unique_id": "58483a1c055dfb600f57c5b867174542",
+          "order_count": 1,
+          "lifetime_value": 4034.44,
+          "value_rank": 19
+        },
+        {
+          "customer_unique_id": "011875f0176909c5cf0b14a9138bb691",
+          "order_count": 1,
+          "lifetime_value": 4016.91,
+          "value_rank": 20
+        }
+      ]
+    },
+    {
+      "columns": [
+        "segment",
+        "customers"
+      ],
+      "rows": [
+        {
+          "segment": "One-time",
+          "customers": 93099
+        },
+        {
+          "segment": "Repeat",
+          "customers": 2948
+        },
+        {
+          "segment": "Highly repeat",
+          "customers": 49
+        }
+      ]
+    }
+  ],
+  "04_product_analysis.sql": [
+    {
+      "columns": [
+        "revenue_rank",
+        "category",
+        "orders",
+        "product_revenue",
+        "gross_value"
+      ],
+      "rows": [
+        {
+          "revenue_rank": 1,
+          "category": "health_beauty",
+          "orders": 8836,
+          "product_revenue": 1258681.34,
+          "gross_value": 1441248.07
+        },
+        {
+          "revenue_rank": 2,
+          "category": "watches_gifts",
+          "orders": 5624,
+          "product_revenue": 1205005.68,
+          "gross_value": 1305541.61
+        },
+        {
+          "revenue_rank": 3,
+          "category": "bed_bath_table",
+          "orders": 9417,
+          "product_revenue": 1036988.68,
+          "gross_value": 1241681.72
+        },
+        {
+          "revenue_rank": 4,
+          "category": "sports_leisure",
+          "orders": 7720,
+          "product_revenue": 988048.97,
+          "gross_value": 1156656.48
+        },
+        {
+          "revenue_rank": 5,
+          "category": "computers_accessories",
+          "orders": 6689,
+          "product_revenue": 911954.32,
+          "gross_value": 1059272.4
+        },
+        {
+          "revenue_rank": 6,
+          "category": "furniture_decor",
+          "orders": 6449,
+          "product_revenue": 729762.49,
+          "gross_value": 902511.79
+        },
+        {
+          "revenue_rank": 7,
+          "category": "housewares",
+          "orders": 5884,
+          "product_revenue": 632248.66,
+          "gross_value": 778397.77
+        },
+        {
+          "revenue_rank": 8,
+          "category": "cool_stuff",
+          "orders": 3632,
+          "product_revenue": 635290.85,
+          "gross_value": 719329.95
+        },
+        {
+          "revenue_rank": 9,
+          "category": "auto",
+          "orders": 3897,
+          "product_revenue": 592720.11,
+          "gross_value": 685384.32
+        },
+        {
+          "revenue_rank": 10,
+          "category": "garden_tools",
+          "orders": 3518,
+          "product_revenue": 485256.46,
+          "gross_value": 584219.21
+        },
+        {
+          "revenue_rank": 11,
+          "category": "toys",
+          "orders": 3886,
+          "product_revenue": 483946.6,
+          "gross_value": 561372.55
+        },
+        {
+          "revenue_rank": 12,
+          "category": "baby",
+          "orders": 2885,
+          "product_revenue": 411764.89,
+          "gross_value": 480118.0
+        },
+        {
+          "revenue_rank": 13,
+          "category": "perfumery",
+          "orders": 3162,
+          "product_revenue": 399124.87,
+          "gross_value": 453338.71
+        },
+        {
+          "revenue_rank": 14,
+          "category": "telephony",
+          "orders": 4199,
+          "product_revenue": 323667.53,
+          "gross_value": 394883.32
+        },
+        {
+          "revenue_rank": 15,
+          "category": "office_furniture",
+          "orders": 1273,
+          "product_revenue": 273960.7,
+          "gross_value": 342532.65
+        },
+        {
+          "revenue_rank": 16,
+          "category": "stationery",
+          "orders": 2311,
+          "product_revenue": 230943.23,
+          "gross_value": 277741.71
+        },
+        {
+          "revenue_rank": 17,
+          "category": "pet_shop",
+          "orders": 1710,
+          "product_revenue": 214315.41,
+          "gross_value": 253876.65
+        },
+        {
+          "revenue_rank": 18,
+          "category": "computers",
+          "orders": 181,
+          "product_revenue": 222963.13,
+          "gross_value": 232799.43
+        },
+        {
+          "revenue_rank": 19,
+          "category": "musical_instruments",
+          "orders": 628,
+          "product_revenue": 191498.88,
+          "gross_value": 210137.37
+        },
+        {
+          "revenue_rank": 20,
+          "category": "Unknown",
+          "orders": 1451,
+          "product_revenue": 179535.28,
+          "gross_value": 207705.09
+        }
+      ]
+    }
+  ],
+  "05_delivery_analysis.sql": [
+    {
+      "columns": [
+        "delivered_orders",
+        "late_delivery_pct",
+        "avg_delivery_days",
+        "avg_vs_estimate_days"
+      ],
+      "rows": [
+        {
+          "delivered_orders": 96476,
+          "late_delivery_pct": 6.77,
+          "avg_delivery_days": 12.56,
+          "avg_vs_estimate_days": -11.18
+        }
+      ]
+    },
+    {
+      "columns": [
+        "customer_state",
+        "delivered_orders",
+        "late_delivery_pct"
+      ],
+      "rows": [
+        {
+          "customer_state": "AL",
+          "delivered_orders": 397,
+          "late_delivery_pct": 21.41
+        },
+        {
+          "customer_state": "MA",
+          "delivered_orders": 717,
+          "late_delivery_pct": 17.43
+        },
+        {
+          "customer_state": "SE",
+          "delivered_orders": 335,
+          "late_delivery_pct": 15.22
+        },
+        {
+          "customer_state": "PI",
+          "delivered_orders": 476,
+          "late_delivery_pct": 13.87
+        },
+        {
+          "customer_state": "CE",
+          "delivered_orders": 1279,
+          "late_delivery_pct": 13.76
+        },
+        {
+          "customer_state": "BA",
+          "delivered_orders": 3256,
+          "late_delivery_pct": 12.16
+        },
+        {
+          "customer_state": "RJ",
+          "delivered_orders": 12353,
+          "late_delivery_pct": 12.1
+        },
+        {
+          "customer_state": "PA",
+          "delivered_orders": 946,
+          "late_delivery_pct": 11.21
+        },
+        {
+          "customer_state": "ES",
+          "delivered_orders": 1995,
+          "late_delivery_pct": 10.73
+        },
+        {
+          "customer_state": "PB",
+          "delivered_orders": 517,
+          "late_delivery_pct": 10.44
+        },
+        {
+          "customer_state": "TO",
+          "delivered_orders": 274,
+          "late_delivery_pct": 9.85
+        },
+        {
+          "customer_state": "MS",
+          "delivered_orders": 701,
+          "late_delivery_pct": 9.7
+        },
+        {
+          "customer_state": "PE",
+          "delivered_orders": 1593,
+          "late_delivery_pct": 9.6
+        },
+        {
+          "customer_state": "RN",
+          "delivered_orders": 474,
+          "late_delivery_pct": 9.28
+        },
+        {
+          "customer_state": "SC",
+          "delivered_orders": 3547,
+          "late_delivery_pct": 8.2
+        },
+        {
+          "customer_state": "GO",
+          "delivered_orders": 1957,
+          "late_delivery_pct": 6.54
+        },
+        {
+          "customer_state": "RS",
+          "delivered_orders": 5344,
+          "late_delivery_pct": 6.08
+        },
+        {
+          "customer_state": "MT",
+          "delivered_orders": 886,
+          "late_delivery_pct": 5.98
+        },
+        {
+          "customer_state": "DF",
+          "delivered_orders": 2080,
+          "late_delivery_pct": 5.67
+        },
+        {
+          "customer_state": "MG",
+          "delivered_orders": 11355,
+          "late_delivery_pct": 4.58
+        },
+        {
+          "customer_state": "SP",
+          "delivered_orders": 40495,
+          "late_delivery_pct": 4.49
+        },
+        {
+          "customer_state": "PR",
+          "delivered_orders": 4923,
+          "late_delivery_pct": 4.04
+        },
+        {
+          "customer_state": "RO",
+          "delivered_orders": 243,
+          "late_delivery_pct": 2.88
+        },
+        {
+          "customer_state": "AM",
+          "delivered_orders": 145,
+          "late_delivery_pct": 2.76
+        }
+      ]
+    }
+  ],
+  "06_payment_analysis.sql": [
+    {
+      "columns": [
+        "payment_type",
+        "orders",
+        "payment_value",
+        "avg_installments"
+      ],
+      "rows": [
+        {
+          "payment_type": "credit_card",
+          "orders": 76505,
+          "payment_value": 12542084.19,
+          "avg_installments": 3.51
+        },
+        {
+          "payment_type": "boleto",
+          "orders": 19784,
+          "payment_value": 2869361.27,
+          "avg_installments": 1.0
+        },
+        {
+          "payment_type": "voucher",
+          "orders": 3866,
+          "payment_value": 379436.87,
+          "avg_installments": 1.0
+        },
+        {
+          "payment_type": "debit_card",
+          "orders": 1528,
+          "payment_value": 217989.79,
+          "avg_installments": 1.0
+        },
+        {
+          "payment_type": "not_defined",
+          "orders": 3,
+          "payment_value": 0.0,
+          "avg_installments": 1.0
+        }
+      ]
+    },
+    {
+      "columns": [
+        "payment_type",
+        "payment_value",
+        "pct_of_total"
+      ],
+      "rows": [
+        {
+          "payment_type": "credit_card",
+          "payment_value": 12542084.19,
+          "pct_of_total": 78.34
+        },
+        {
+          "payment_type": "boleto",
+          "payment_value": 2869361.27,
+          "pct_of_total": 17.92
+        },
+        {
+          "payment_type": "voucher",
+          "payment_value": 379436.87,
+          "pct_of_total": 2.37
+        },
+        {
+          "payment_type": "debit_card",
+          "payment_value": 217989.79,
+          "pct_of_total": 1.36
+        },
+        {
+          "payment_type": "not_defined",
+          "payment_value": 0.0,
+          "pct_of_total": 0.0
+        }
+      ]
+    }
+  ],
+  "07_review_analysis.sql": [
+    {
+      "columns": [
+        "review_rows",
+        "reviewed_orders",
+        "average_review_score"
+      ],
+      "rows": [
+        {
+          "review_rows": 98410,
+          "reviewed_orders": 98167,
+          "average_review_score": 4.09
+        }
+      ]
+    },
+    {
+      "columns": [
+        "review_score",
+        "reviews",
+        "pct"
+      ],
+      "rows": [
+        {
+          "review_score": 1,
+          "reviews": 11282,
+          "pct": 11.46
+        },
+        {
+          "review_score": 2,
+          "reviews": 3114,
+          "pct": 3.16
+        },
+        {
+          "review_score": 3,
+          "reviews": 8097,
+          "pct": 8.23
+        },
+        {
+          "review_score": 4,
+          "reviews": 19007,
+          "pct": 19.31
+        },
+        {
+          "review_score": 5,
+          "reviews": 56910,
+          "pct": 57.83
+        }
+      ]
+    },
+    {
+      "columns": [
+        "category",
+        "reviewed_orders",
+        "average_review_score"
+      ],
+      "rows": [
+        {
+          "category": "office_furniture",
+          "reviewed_orders": 1256,
+          "average_review_score": 3.49
+        },
+        {
+          "category": "fashion_male_clothing",
+          "reviewed_orders": 110,
+          "average_review_score": 3.64
+        },
+        {
+          "category": "fixed_telephony",
+          "reviewed_orders": 214,
+          "average_review_score": 3.68
+        },
+        {
+          "category": "audio",
+          "reviewed_orders": 347,
+          "average_review_score": 3.83
+        },
+        {
+          "category": "Unknown",
+          "reviewed_orders": 1434,
+          "average_review_score": 3.84
+        },
+        {
+          "category": "construction_tools_safety",
+          "reviewed_orders": 166,
+          "average_review_score": 3.84
+        },
+        {
+          "category": "home_confort",
+          "reviewed_orders": 394,
+          "average_review_score": 3.84
+        },
+        {
+          "category": "bed_bath_table",
+          "reviewed_orders": 9212,
+          "average_review_score": 3.9
+        },
+        {
+          "category": "furniture_living_room",
+          "reviewed_orders": 414,
+          "average_review_score": 3.9
+        },
+        {
+          "category": "furniture_decor",
+          "reviewed_orders": 6347,
+          "average_review_score": 3.91
+        },
+        {
+          "category": "computers_accessories",
+          "reviewed_orders": 6603,
+          "average_review_score": 3.94
+        },
+        {
+          "category": "home_construction",
+          "reviewed_orders": 484,
+          "average_review_score": 3.94
+        },
+        {
+          "category": "art",
+          "reviewed_orders": 199,
+          "average_review_score": 3.95
+        },
+        {
+          "category": "fashion_underwear_beach",
+          "reviewed_orders": 117,
+          "average_review_score": 3.95
+        },
+        {
+          "category": "telephony",
+          "reviewed_orders": 4163,
+          "average_review_score": 3.95
+        },
+        {
+          "category": "air_conditioning",
+          "reviewed_orders": 246,
+          "average_review_score": 3.96
+        },
+        {
+          "category": "agro_industry_and_commerce",
+          "reviewed_orders": 182,
+          "average_review_score": 4.0
+        },
+        {
+          "category": "baby",
+          "reviewed_orders": 2853,
+          "average_review_score": 4.01
+        },
+        {
+          "category": "kitchen_dining_laundry_garden_furniture",
+          "reviewed_orders": 244,
+          "average_review_score": 4.01
+        },
+        {
+          "category": "christmas_supplies",
+          "reviewed_orders": 126,
+          "average_review_score": 4.02
+        }
+      ]
+    }
+  ]
+}
